@@ -3,6 +3,7 @@ export const profile = {
   initials: "EA",
   role: "Frontend Developer",
   location: "Ghana",
+  experience: "5+ years in frontend development",
   summary:
     "I build clean, responsive web experiences with React, Next.js, Angular, PHP, and thoughtful UI/UX design.",
   email: "elizabethafriyieofficial@gmail.com",

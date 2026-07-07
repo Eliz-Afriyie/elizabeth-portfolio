@@ -92,10 +92,10 @@ html {
 .expertise-rotator {
   color: #20c883;
   display: inline-grid;
-  font-size: 0.78em;
-  min-height: 1.15em;
+  font-size: 0.9em;
+  min-height: 1.05em;
   min-width: min(100%, 12.5ch);
-  vertical-align: bottom;
+  vertical-align: baseline;
 }
 
 .expertise-rotator > span {

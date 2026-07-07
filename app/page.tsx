@@ -46,9 +46,9 @@ export default function Home() {
       <section className="relative overflow-hidden bg-[#2b2b2b]" id="top">
         <div className="relative mx-auto grid min-h-[650px] w-full max-w-6xl items-center px-6 pb-10 pt-24 md:grid-cols-[0.95fr_1.05fr]">
           <div className="relative z-10 py-20">
-            <p className="text-xl text-zinc-200">Hi There!</p>
-            <h1 className="mt-2 max-w-xl text-5xl font-black leading-tight sm:text-6xl">
-              I am a{" "}
+            <p className="text-lg text-zinc-200 sm:text-xl">Hi There!</p>
+            <h1 className="mt-1 max-w-xl text-4xl font-black leading-none sm:text-5xl">
+              I am{" "}
               <span
                 aria-label={heroExpertise.join(", ")}
                 className="expertise-rotator"
@@ -58,7 +58,7 @@ export default function Home() {
                 ))}
               </span>
             </h1>
-            <p className="mt-4 text-2xl text-zinc-200">
+            <p className="mt-1 text-xl text-zinc-200 sm:text-2xl">
               I make the complex simple.
             </p>
             <a className="button-primary mt-7" href={`mailto:${profile.email}`}>
@@ -144,6 +144,10 @@ export default function Home() {
               <p>
                 <span className="font-bold text-white">Phone:</span>{" "}
                 {profile.phone}
+              </p>
+              <p>
+                <span className="font-bold text-white">Experience:</span>{" "}
+                {profile.experience}
               </p>
             </div>
 
